@@ -1,0 +1,71 @@
+# Blender MTL File: 'Old Computer Monitor.blend'
+# Material Count: 6
+
+newmtl Back
+Ns 323.999982
+Ka 1.000000 1.000000 1.000000
+Kd 0.800000 0.800000 0.800000
+Ks 0.500000 0.500000 0.500000
+Ke 0.000000 0.000000 0.000000
+Ni 1.450000
+d 1.000000
+illum 2
+map_Bump /Volumes/Main 4TB/Business/Digital Products/Assets/Old Computer Monitor/textures BACK/Old Computer Monitor BACK_Material.002_Normal.png
+map_Kd /Volumes/Main 4TB/Business/Digital Products/Assets/Old Computer Monitor/textures BACK/Old Computer Monitor BACK_Material.002_BaseColor.png
+map_Ns /Volumes/Main 4TB/Business/Digital Products/Assets/Old Computer Monitor/textures BACK/Old Computer Monitor BACK_Material.002_Roughness.png
+refl /Volumes/Main 4TB/Business/Digital Products/Assets/Old Computer Monitor/textures BACK/Old Computer Monitor BACK_Material.002_Metallic.png
+
+newmtl Front
+Ns 250.000000
+Ka 1.000000 1.000000 1.000000
+Kd 0.800000 0.800000 0.800000
+Ks 0.500000 0.500000 0.500000
+Ke 0.000000 0.000000 0.000000
+Ni 1.450000
+d 1.000000
+illum 2
+map_Bump /Users/desertsageseals/Desktop/Weeklys/Computer Stack/Assets/Computer Textures 2/Computer3_Material.001_Normal.png
+map_Ns /Users/desertsageseals/Desktop/Weeklys/Computer Stack/Assets/Computer Textures 2/Computer3_Material.001_Roughness.png
+
+newmtl Metal
+Ns 250.000000
+Ka 0.498022 0.498022 0.498022
+Kd 0.119275 0.119275 0.119275
+Ks 0.500000 0.500000 0.500000
+Ke 0.000000 0.000000 0.000000
+Ni 1.450000
+d 1.000000
+illum 3
+map_Bump /Users/desertsageseals/Desktop/Weeklys/Computer Stack/Assets/Computer Textures 2/Computer3_Metal_Normal.png
+map_Kd /Users/desertsageseals/Desktop/Weeklys/Computer Stack/Assets/Computer Textures 2/Computer3_Metal_BaseColor.png
+
+newmtl Screen
+Ns 250.000000
+Ka 1.000000 1.000000 1.000000
+Kd 0.800000 0.800000 0.800000
+Ks 0.500000 0.500000 0.500000
+Ke 0.000000 0.000000 0.000000
+Ni 1.450000
+d 1.000000
+illum 2
+map_Bump -bm 0.100000 /Users/desertsageseals/Desktop/Weeklys/Computer Stack/Assets/Computer Textures 2/Computer3_Material.001_Normal.png
+
+newmtl White
+Ns 250.000000
+Ka 1.000000 1.000000 1.000000
+Kd 0.800000 0.800000 0.800000
+Ks 0.500000 0.500000 0.500000
+Ke 0.000000 0.000000 0.000000
+Ni 1.450000
+d 1.000000
+illum 2
+
+newmtl Yellow
+Ns 250.000000
+Ka 1.000000 1.000000 1.000000
+Kd 0.800000 0.439537 0.029413
+Ks 0.500000 0.500000 0.500000
+Ke 0.000000 0.000000 0.000000
+Ni 1.450000
+d 1.000000
+illum 2
